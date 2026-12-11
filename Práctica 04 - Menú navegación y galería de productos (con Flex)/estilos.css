@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+    padding: 0;
+    font: 'Arial',sans-serif;
+    background-color: #F4F4F4;
+    display: flex;
+    flex-direction: column;
+    header{
+        background-color: #4CAF50;
+        color: white;
+        text-align: center;
+
+        .cabecera-imagen{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        
+            img{
+                width: 200px;
+                height: 150px;
+                margin: 15px;
+            }
+        }
+
+        nav{
+            ul{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 30px;
+            
+                li{
+                    list-style: none;
+                    a{
+                        color: white;
+                        text-decoration: none;
+                    }
+                }
+            }
+        }   
+    }
+
+    main{
+        padding: 0 2rem 2rem 2rem;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        flex: 1;
+
+        .contenedor-principal{
+            h1{
+                text-align: center;
+            }
+
+        }
+        .contenedor-tarjetas-producto{
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+            .tarjeta{
+                border: 2px solid #CCC;
+                border-radius: 10px;
+                padding: 20px;
+                width: 300px;
+                text-align: center;
+                justify-content: center;
+                background-color: #F9F9F9;
+                box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+                
+                img{
+                    width: 70%;
+                    border-radius: 10px;
+                }
+                h2{
+                    color: #333;
+                }
+                .descripcion-producto{
+                    color: #777;
+                }
+                .precio{
+                    color: #E74C3C;
+                }
+                transition: 0.3s;
+                &:hover{
+                    transform: scale(1.05);
+                    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+                }
+            }
+            
+        }
+        .reserva{
+            border: 2px solid #CCC;
+            border-radius: 10px;
+            margin: 30px;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            justify-content: center;
+            background-color: #F9F9F9;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+                
+        }
+    }
+    footer{
+        margin-top: auto;
+        background-color: #4CAF50;
+        color: white;
+        text-align: center;
+        font-size: 0.9rem;
+    }
+}
